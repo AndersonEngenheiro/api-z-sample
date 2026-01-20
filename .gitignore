@@ -1,0 +1,31 @@
+# Zig
+.zig-cache/
+zig-out/
+
+# Rust
+target/
+**/*.rs.bk
+
+# Go
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+# Test binary, built with `go test -c`
+*.test
+# Output of the go-api build
+/go-api/go-api-server
+
+# JavaScript / Node / WASM
+node_modules/
+npm-debug.log
+*.o
+*.a
+# Ignore the generated wasm file if it matches the pattern
+*.wasm
+
+# OS
+.DS_Store
+.vscode/
